@@ -1,0 +1,38 @@
+{
+  "alice": {
+    "last_hash": "24130824DB7E0DBC",
+    "seed": "990E",
+    "seq": 100,
+    "max_seq": 100
+  },
+  "administrator": {
+    "last_hash": "DC08FA43FE2AA295",
+    "seed": "DC88",
+    "seq": 100,
+    "max_seq": 100
+  },
+  "bob": {
+    "last_hash": "FBCB3162E7FCE635",
+    "seed": "F826",
+    "seq": 9,
+    "max_seq": 10
+  },
+  "aeva": {
+    "last_hash": "FDB15E1DE5C7843C",
+    "seed": "615E",
+    "seq": 8,
+    "max_seq": 10
+  },
+  "admini": {
+    "last_hash": "C91F63855093EA83",
+    "seed": "F5C2",
+    "seq": 100,
+    "max_seq": 100
+  },
+  "panini": {
+    "last_hash": "43C3C2E8D95F4760",
+    "seed": "F70B",
+    "seq": 1,
+    "max_seq": 1
+  }
+}
